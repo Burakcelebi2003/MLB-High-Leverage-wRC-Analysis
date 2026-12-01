@@ -87,7 +87,3 @@ The findings will help evaluate the relationship between performance in high-pre
 - NumPy
 - Matplotlib
 - Scikit-learn
-
-## Project Status
-
-In Progress
